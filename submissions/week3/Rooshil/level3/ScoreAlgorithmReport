@@ -1,0 +1,11 @@
+Defined quality as a sentence with relevance, coherence, and proper grammar. Creativity is not necessary for a sentence to have good quality.
+
+The highest and lowest scoring texts are put in the screenshots folder. As you can see with the highest score, the sentence was short, and nearly made complete sense. My algorithm mainly checks for the punctuation, unique words, and relevancy to the prompt. It was hard to make the algorithm check if the sentence made sense, as it would have to have a larger data set to compare the sentence to.
+The lowest score probably had a low relevancy score. Other than the first sentence, food was not mentioned anywhere else, and it may have also failed the grammar check.
+
+
+The other tests are found in the level3tests and level3tests2 files. These results vary from a score of 10-65, where a lot of them have poor grammar, and repeat a lot of words, hence points are deduced. These sentences tend to be longer and allows more chances for mistakes to be made.
+
+To an extent, my metric correlates with good text, as the score with 90 was the most readable, and the score with 10 was gibberish. But it's hard to make the algorithm recognise that a sentence means nothing even though all the grammar is correct. I would change the score of 90 to a score of 70 since the sentence had a mistake which ruined its meaning. A lot of the scores with 40-60 scores varied in quality so there may be need for more correction on those as well.
+
+High quality doesn't just mean good grammar and punctuation. The sentence actually needs to mean something, which is harder to detect, and would probably need a large data set to compare the sentence to.
