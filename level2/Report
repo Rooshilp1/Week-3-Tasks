@@ -1,0 +1,9 @@
+Changing Max_length values gave a different number of tokens that the algorithm can use. Max_length = 10 had a lot less words and punctuation compare to Max_Length = 100
+
+Increasing temperature gave a more random output and the sentences were a lot different.
+
+Increasing top_k widens the variety of words that are used.
+
+The best results usually came from Max_Length = 100, Temperature = 1.0 and top_k = 100, as the sentences were usually more coherent and understandable.
+
+The time generation varied, as some results used different number of tokens. Some exceeded 5 seconds, while most remained under 3 seconds.
